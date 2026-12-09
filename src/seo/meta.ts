@@ -162,9 +162,9 @@ function blogPostMeta(post: BlogPost): RouteMeta {
 export const ROUTES_META: RouteMeta[] = [
   {
     path: '/',
-    title: 'UpLevel | AI Systems for Cleaning Companies, Built by an Operator',
+    title: 'UpLevel Automations | AI Automations for Cleaning Businesses',
     description:
-      'Run your cleaning company on AI, not more office staff. I took mine from $13K to $60K a month with AI systems I built. Now I build them for other cleaning companies: lead follow-up, back office, and an AI foundation you own. Builds from $1,500, 30-day money-back guarantee.',
+      'AI automations for cleaning businesses, from Roy Banwell, co-owner of Catalina Cleaning in Miami. Now building No Lead Left Behind: every lead followed up by text until they book, say no or opt out.',
   },
   {
     path: '/ai-readiness',
