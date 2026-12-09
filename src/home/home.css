@@ -1585,3 +1585,11 @@
     transform: none;
   }
 }
+
+/* Minimal homepage (2026-12-09): keep the portrait small on phones so the headline and the
+   getnllb.com button stay near the top of the screen. */
+@media (max-width: 860px) {
+  .vc-hero .vc-portrait {
+    max-width: 160px;
+  }
+}

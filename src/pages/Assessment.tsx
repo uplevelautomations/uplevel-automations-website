@@ -518,8 +518,8 @@ function Results({
         <button type="button" onClick={onRestart} className="hover:text-slate-900">
           ↻ Retake the quiz
         </button>
-        <Link to="/#start" className="hover:text-slate-900">
-          See both ways to start →
+        <Link to="/" className="hover:text-slate-900">
+          Back to the homepage →
         </Link>
       </div>
     </div>
